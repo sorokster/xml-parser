@@ -1,0 +1,30 @@
+Title: Bayesian illumination: Inference and quality-diversity accelerate generative molecular models, by Jonas Verhellen
+Link: https://scipost.org/SciPostChem.4.1.001
+
+Title: Conditional generative models for sampling and phase transition indication in spin systems, by Japneet Singh, Mathias S. Scheurer, Vipul Arora
+Link: https://scipost.org/SciPostPhys.11.2.043
+
+Title: Symmetry meets AI, by Gabriela Barenboim, Johannes Hirn, Veronica Sanz
+Link: https://scipost.org/SciPostPhys.11.1.014
+
+Title: Machine learning and quantum devices, by Florian Marquardt
+Link: https://scipost.org/SciPostPhysLectNotes.29
+
+Title: Supervised learning of few dirty bosons with variable particle number, by Pere Mujal, Àlex Martínez Miguel, Artur Polls, Bruno Juliá-Díaz, Sebastiano Pilati
+Link: https://scipost.org/SciPostPhys.10.3.073
+
+Title: Improved neural network Monte Carlo simulation, by I-Kai Chen, Matthew D. Klimek, Maxim Perelstein
+Link: https://scipost.org/SciPostPhys.10.1.023
+
+Title: Neural network-based approach to phase space integration, by Matthew D. Klimek, Maxim Perelstein
+Link: https://scipost.org/SciPostPhys.9.4.053
+
+Title: Detecting nematic order in STM/STS data with artificial intelligence, by Jeremy B. Goetz, Yi Zhang, Michael J. Lawler
+Link: https://scipost.org/SciPostPhys.8.6.087
+
+Title: From complex to simple : hierarchical free-energy landscape renormalized in deep neural networks, by Hajime Yoshino
+Link: https://scipost.org/SciPostPhysCore.2.2.005
+
+Title: Deep-learning jets with uncertainties and more, by Sven Bollweg, Manuel Haussmann, Gregor Kasieczka, Michel Luchmann, Tilman Plehn, Jennifer Thompson
+Link: https://scipost.org/SciPostPhys.8.1.006
+
